@@ -152,10 +152,6 @@ is exported or uploaded.
 -   Add additional notification channels for approved escalation
     workflows.
 
-## Contributors
-
-Add the names of all project team members here.
-
 ## License
 
 This project is developed for educational purposes. Add an appropriate
