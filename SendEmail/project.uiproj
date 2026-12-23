@@ -1,6 +1,0 @@
-{
-  "ProjectType": "Process",
-  "Name": "SendEmail",
-  "Description": null,
-  "MainFile": "Main.xaml"
-}
